@@ -1,0 +1,18 @@
+[project]
+name = "credit-card-fraud-prediction"
+version = "0.1.0"
+requires-python = ">= 3.12.12"
+dependencies = [
+    "ipywidgets>=8.1.9",
+    "kagglehub>=1.0.3",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "optuna>=5.1.0",
+    "optuna-integration[xgboost]>=5.1.0",
+    "pandas>=3.1.1",
+    "python-dotenv>=1.2.4",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+    "seaborn>=0.13.2",
+    "xgboost>=3.4.1",
+]
